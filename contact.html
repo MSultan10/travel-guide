@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        main {
+            max-width: 800px;
+            margin: auto;
+            padding: 0 20px 60px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <nav class="navbar">
+            <div class="nav-inner">
+                <div class="brand">
+                    <div class="logo">TG</div>
+                    <div>
+                        <h2>Travel & Tourism Guide</h2>
+                    </div>
+                </div>
+
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </nav>
+
+        <section id="contact" class="section" style="margin-bottom: 10px; margin-top: 86px;
+        ">
+            <h1 style="text-align: center;">Contact Us</h1>
+            <p class="muted">Have a question or want to contribute content?</p>
+
+            <form action="#" >
+                <div class="row">
+                    <div>
+                        <label for="name">Full name *</label>
+                        <input id="name" name="name" type="text" required placeholder="Your name">
+                    </div>
+
+                    <div>
+                        <label for="email">Email *</label>
+                        <input id="email" name="email" type="email" required placeholder="you@example.com">
+                    </div>
+                </div>
+
+                <label for="subject">Subject *</label>
+                <input id="subject" name="subject" type="text" required placeholder="Short subject">
+
+                <fieldset>
+                    <legend>Type of inquiry *</legend>
+                    <label><input type="radio" name="inquiry" value="contribute" required> Contribute
+                        content</label><br>
+                    <label><input type="radio" name="inquiry" value="question"> General question</label><br>
+                    <label><input type="radio" name="inquiry" value="bug"> Report an issue</label>
+                </fieldset>
+
+                <label for="country">Country of interest</label>
+                <select id="country" name="country">
+                    <option value="">(optional)</option>
+                    <option>United Kingdom</option>
+                    <option>France</option>
+                    <option>Japan</option>
+                    <option>Italy</option>
+                    <option>Egypt</option>
+                </select>
+
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required placeholder="Write your message..."></textarea>
+
+                <button type="submit" class="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
